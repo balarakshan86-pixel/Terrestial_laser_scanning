@@ -26,7 +26,7 @@ ESP32_USB_VIDS = {0x10C4, 0x1A86, 0x0403, 0x303A}
 # ============================================================================
 # Leave as None for live ESP32 capture, set a CSV path here, OR pass via CLI:
 #   python main_final.py scan_20261130_xxxxxx.csv
-REPLAY_CSV_PATH = "scan_20261130_013536.csv"
+REPLAY_CSV_PATH = "file name"
 
 # Trim stalled servo travel limits (cuts piled-up dark-blue rims)
 TRIM_START_PAN_DEG = 0.0    # Drop columns with Pan < this value
